@@ -10,7 +10,7 @@ if ( ! defined( 'ABSPATH' ) ) exit;
 
 add_filter( 'the_content', function ( $content ) {
     if ( is_single() ) {
-        $content .= '<p><strong>Thanks for reading!</strong></p>';
+        $content .= '<p><strong>Thanks for Keep Healping!</strong></p>';
     }
     return $content;
 } );
