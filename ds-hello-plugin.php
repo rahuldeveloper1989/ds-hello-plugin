@@ -2,7 +2,7 @@
 /**
  * Plugin Name: DS Hello Plugin
  * Description: Shows a custom message and reading time at the end of posts, pages or products.
- * Version: 1.4
+ * Version: 2.0
  * Author: Debasish Singha Roy
  * Text Domain: ds-hello-plugin
  * Domain Path: /languages
